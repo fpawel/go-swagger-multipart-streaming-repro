@@ -1,0 +1,15 @@
+$ go version
+go version go1.26.4 darwin/arm64
+
+$ go tool swagger version
+version: v0.35.3
+commit: (unknown, mod sum: "h1:TjesBnknEKhd5y1KOngCAYuySA+SN42UmSy4kYtTLNU=")
+
+$ go env GOOS GOARCH
+darwin
+arm64
+
+$ sw_vers
+ProductName:		macOS
+ProductVersion:		26.5.2
+BuildVersion:		25F84

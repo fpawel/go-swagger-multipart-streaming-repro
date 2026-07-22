@@ -1,0 +1,15 @@
+go run ./cmd/slow-client --url http://localhost:8082
+18:48:57.866970 request started: http://localhost:8082
+18:48:57.872799 client wrote 65536 bytes
+18:48:57.872802 client paused for 3s
+18:49:00.873906 client resumed
+18:49:00.875930 client wrote 1.00 MiB
+18:49:00.876759 client wrote 2.00 MiB
+18:49:00.877678 client wrote 3.00 MiB
+18:49:00.878713 client wrote 4.00 MiB
+18:49:00.879786 client wrote 5.00 MiB
+18:49:00.880779 client wrote 6.00 MiB
+18:49:00.881706 client wrote 7.00 MiB
+18:49:00.882500 client wrote 8.00 MiB
+18:49:00.882838 multipart body closed
+18:49:00.885550 response received: 204 No Content

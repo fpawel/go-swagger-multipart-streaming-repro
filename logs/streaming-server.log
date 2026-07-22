@@ -1,0 +1,6 @@
+go run ./cmd/streaming-server
+18:48:47.183844 streaming proof-of-concept server listening on :8082
+  10.689s  server: request received
+  10.689s  application handler started
+18:48:57.873028 application handler received "payload.bin"
+18:49:00.885169 application handler finished: 8388608 bytes

@@ -1,0 +1,39 @@
+swagger: "2.0"
+info:
+  title: Multipart Upload Streaming Reproducer
+  version: "1.0.0"
+  description: >-
+    Minimal Swagger 2.0 API used to reproduce that a go-swagger generated
+    multipart/form-data binder invokes the application handler only after the
+    complete multipart body has been parsed.
+basePath: /api
+schemes:
+  - http
+consumes:
+  - multipart/form-data
+produces:
+  - application/json
+paths:
+  /upload:
+    post:
+      tags:
+        - upload
+      operationId: uploadFile
+      summary: Upload one file
+      parameters:
+        - name: file
+          in: formData
+          required: true
+          type: file
+          minLength: 1
+          maxLength: 67108864
+          description: File to upload, from 1 byte to 64 MiB.
+      responses:
+        "204":
+          description: Upload consumed successfully.
+        "400":
+          description: Invalid multipart request.
+        "413":
+          description: Multipart request body is too large.
+        "422":
+          description: File size violates minLength or maxLength.
