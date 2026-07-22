@@ -1,15 +1,15 @@
 go run ./cmd/slow-client --url http://localhost:8081/api/upload
-18:37:57.068243 request started: http://localhost:8081/api/upload
-18:37:57.072042 client wrote 65536 bytes
-18:37:57.072046 client paused for 3s
-18:38:00.073135 client resumed
-18:38:00.075040 client wrote 1.00 MiB
-18:38:00.080995 client wrote 2.00 MiB
-18:38:00.083594 client wrote 3.00 MiB
-18:38:00.084764 client wrote 4.00 MiB
-18:38:00.085606 client wrote 5.00 MiB
-18:38:00.090659 client wrote 6.00 MiB
-18:38:00.091815 client wrote 7.00 MiB
-18:38:00.092610 client wrote 8.00 MiB
-18:38:00.092673 multipart body closed
-18:38:00.101017 response received: 204 No Content
+19:24:23.948385 request started: http://localhost:8081/api/upload
+19:24:23.954257 client wrote 65536 bytes
+19:24:23.954261 client paused for 3s
+19:24:26.955331 client resumed
+19:24:26.956093 client wrote 1.00 MiB
+19:24:26.956655 client wrote 2.00 MiB
+19:24:26.957839 client wrote 3.00 MiB
+19:24:26.959229 client wrote 4.00 MiB
+19:24:26.959771 client wrote 5.00 MiB
+19:24:26.961621 client wrote 6.00 MiB
+19:24:26.962506 client wrote 7.00 MiB
+19:24:26.963198 client wrote 8.00 MiB
+19:24:26.963224 multipart body closed
+19:24:26.968531 response received: 204 No Content

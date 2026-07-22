@@ -1,5 +1,5 @@
 go run ./cmd/generated-server
-18:37:44.501704 generated go-swagger server listening on :8081
-18:37:44.502533 Serving multipart upload at http://[::]:8081
-18:38:00.100373 application handler started
-18:38:00.100724 application handler finished: 8388608 bytes
+19:24:16.560566 generated go-swagger server listening on :8081
+19:24:16.561394 Serving multipart upload at http://[::]:8081
+19:24:26.967635 application handler started
+19:24:26.968255 application handler finished: 8388608 bytes

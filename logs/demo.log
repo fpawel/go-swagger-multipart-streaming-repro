@@ -1,25 +1,25 @@
 go run ./cmd/demo
 
 === current ===
-      4ms  client: upload started
-      4ms  server: request received
-      4ms  client: paused after first chunk
-    255ms  client: upload body closed
-    255ms  application handler started
-    255ms  application: copy started
-    255ms  application: copy finished
-    256ms  client: response received
+      6ms  client: upload started
+      6ms  server: request received
+      6ms  client: paused after first chunk
+    257ms  client: upload body closed
+    258ms  application handler started
+    258ms  application: copy started
+    258ms  application: copy finished
+    258ms  client: response received
 HTTP status: 204
 application started while client was paused: false
 
 === streaming-poc ===
       1ms  client: upload started
-      1ms  server: request received
       1ms  client: paused after first chunk
-      1ms  application handler started
-      1ms  application: copy started
-      1ms  client: upload body closed
-      1ms  application: copy finished
-      1ms  client: response received
+      2ms  server: request received
+      2ms  application handler started
+      2ms  application: copy started
+      2ms  client: upload body closed
+      2ms  application: copy finished
+      2ms  client: response received
 HTTP status: 204
 application started while client was paused: true
